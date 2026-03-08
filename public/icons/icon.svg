@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#3b82f6"/>
+  <g transform="translate(80, 80)" fill="none" stroke="white" stroke-width="20" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Pencil -->
+    <path d="M280 60 L300 40 L320 60 L140 240 L100 260 L120 220 Z" fill="white" opacity="0.9"/>
+    <!-- Canvas frame -->
+    <rect x="20" y="20" width="280" height="280" rx="16" stroke-width="16"/>
+    <!-- Shapes inside -->
+    <circle cx="100" cy="120" r="35" fill="white" opacity="0.5" stroke="none"/>
+    <rect x="170" y="160" width="80" height="60" rx="8" fill="white" opacity="0.5" stroke="none"/>
+    <!-- Draw line -->
+    <path d="M60 250 Q120 180 200 220" stroke="white" stroke-width="12" opacity="0.7"/>
+  </g>
+</svg>

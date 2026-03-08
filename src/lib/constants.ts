@@ -1,0 +1,10 @@
+export const DEFAULT_STROKE = "#000000";
+export const DEFAULT_FILL = "transparent";
+export const DEFAULT_BRUSH_SIZE = 3;
+export const DEFAULT_FONT_SIZE = 20;
+export const DEFAULT_FONT_FAMILY = "Arial";
+export const ZOOM_MIN = 0.1;
+export const ZOOM_MAX = 10;
+export const ZOOM_STEP = 1.05;
+export const STORAGE_KEY = "infinite-canvas-state";
+export const MAX_HISTORY = 50;
